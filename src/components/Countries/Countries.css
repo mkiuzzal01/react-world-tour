@@ -7,3 +7,7 @@
 .country-flag{
     width:100px;
 }
+.visited-country{
+    display: flex;
+    gap: 20px;
+}
