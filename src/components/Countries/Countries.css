@@ -11,3 +11,7 @@
     display: flex;
     gap: 20px;
 }
+.visited-country-li{
+    border: 2px solid skyblue;
+    padding:10px;
+}
