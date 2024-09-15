@@ -10,8 +10,11 @@ const Country = ({country,visitedCountriesHandlar}) => {
     //     setVisite(!Visited);
     // }
 
-
-    return <div className="country"></div>;
+    // this is element its dynamically rendering
+    return (
+        <div className="country">
+        </div>
+    );
 };
 
 export default Country;
