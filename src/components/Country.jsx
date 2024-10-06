@@ -12,7 +12,10 @@ const Country = ({country,visitedCountriesHandlar}) => {
 
     // this is element its dynamically rendering
     return (
-        <div className="country">
+        <div className={`country ${Visited?'visited':'country'}`}>
+
+            <h3>Name:{name.common}</h3>
+            <img src={flags.png} alt="" />
         </div>
     );
 };
