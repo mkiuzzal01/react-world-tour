@@ -19,6 +19,8 @@ const Country = ({country,visitedCountriesHandlar}) => {
             <h4>Population: {population}</h4>
             <h5>Area: {area}</h5>
             <h5>Code: {cca3}</h5>
+
+            {/* <button onClick={()=>visitedCountriesHandlar(country)}>Mark Visited Country</button> */}
         </div>
     );
 };
