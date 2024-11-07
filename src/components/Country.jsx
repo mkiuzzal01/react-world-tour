@@ -21,6 +21,7 @@ const Country = ({country,visitedCountriesHandlar}) => {
             <h5>Code: {cca3}</h5>
 
             {/* <button onClick={()=>visitedCountriesHandlar(country)}>Mark Visited Country</button> */}
+            <button onClick={()=>{visitedCountriesHandlar(country);setVisite(!Visited);}} className={Visited?'visited-btn':''}>{Visited? 'Visited':'Going'}</button>
         </div>
     );
 };
