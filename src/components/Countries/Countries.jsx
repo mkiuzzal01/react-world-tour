@@ -6,6 +6,8 @@ import './Countries.css'
 
 const Countries = () => {
     const [Countries,setCountries] = useState([])
+    const [visitedCountries,setVisitedCountries] = useState([]);
+
     return <div></div>;
 };
 
