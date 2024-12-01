@@ -8,6 +8,11 @@ const Countries = () => {
     const [Countries,setCountries] = useState([])
     const [visitedCountries,setVisitedCountries] = useState([]);
 
+    const visitedCountriesHandlar = country =>{
+        const newCountries = [...visitedCountries,country];
+        setVisitedCountries(newCountries);
+    }
+
     return <div></div>;
 };
 
