@@ -19,7 +19,12 @@ useEffect(()=>{
         .then(data => setCountries(data))
 },[])
 
-    return <div></div>;
+    return (
+        // display data with element
+        <div>
+            <h4>Countries: {Countries.length}</h4>
+        </div>
+    );
 };
 
 export default Countries;
