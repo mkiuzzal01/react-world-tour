@@ -23,6 +23,7 @@ useEffect(()=>{
         // display data with element
         <div>
             <h4>Countries: {Countries.length}</h4>
+            <h4>Visited-Country: {visitedCountries.length}</h4>
         </div>
     );
 };
