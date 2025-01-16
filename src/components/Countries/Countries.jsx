@@ -24,6 +24,12 @@ useEffect(()=>{
         <div>
             <h4>Countries: {Countries.length}</h4>
             <h4>Visited-Country: {visitedCountries.length}</h4>
+            <ul className="visited-country">
+                {
+                visitedCountries.map((visitedCountries,idx)=><li key={visitedCountries.ccn3} className="visited-country-li" >{visitedCountries.name.common}
+                <div>
+                }
+            </ul>
         </div>
     );
 };
