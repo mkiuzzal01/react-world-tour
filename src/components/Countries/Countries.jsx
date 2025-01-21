@@ -28,8 +28,12 @@ useEffect(()=>{
                 {
                 visitedCountries.map((visitedCountries,idx)=><li key={visitedCountries.ccn3} className="visited-country-li" >{visitedCountries.name.common}
                 <div>
+                    <img className="country-flag" key={idx} src={visitedCountries.flags.png} alt="" />
+                </div>
+                </li>)
                 }
             </ul>
+                
         </div>
     );
 };
