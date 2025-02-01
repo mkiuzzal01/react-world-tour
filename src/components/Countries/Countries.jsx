@@ -34,6 +34,10 @@ useEffect(()=>{
                 }
             </ul>
                 
+                {/* display element */}
+
+            <div className="Countries-container">
+            <div className="Countries-container"></div>
         </div>
     );
 };
