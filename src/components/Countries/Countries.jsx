@@ -37,7 +37,13 @@ useEffect(()=>{
                 {/* display element */}
 
             <div className="Countries-container">
-            <div className="Countries-container"></div>
+            {
+                Countries.map(country=> <Country 
+                    key={country.ccn3} country = {country}
+                    visitedCountriesHandlar = {visitedCountriesHandlar}
+                    ></Country>)
+            }
+            </div>
         </div>
     );
 };
