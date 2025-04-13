@@ -6,3 +6,7 @@ An interactive React and Vite web app that fetches global country data from the 
 - Loads all countries from `https://restcountries.com/v3.1/all`
 - Displays country flag, common name, population, area, and `cca3` code
 - Toggle visited status and track visited countries with flag thumbnails
+
+## Components
+- `Countries` — API fetch, visited state management, and 3-column grid
+- `Country` — Individual country card and visited toggle button
