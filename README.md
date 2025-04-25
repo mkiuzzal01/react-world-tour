@@ -10,3 +10,6 @@ An interactive React and Vite web app that fetches global country data from the 
 ## Components
 - `Countries` — API fetch, visited state management, and 3-column grid
 - `Country` — Individual country card and visited toggle button
+
+## Tech Stack
+- React 18, Vite, CSS Grid & Flexbox
