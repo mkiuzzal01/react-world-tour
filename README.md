@@ -13,3 +13,9 @@ An interactive React and Vite web app that fetches global country data from the 
 
 ## Tech Stack
 - React 18, Vite, CSS Grid & Flexbox
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
